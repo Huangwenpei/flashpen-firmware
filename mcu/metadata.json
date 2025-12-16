@@ -1,0 +1,25 @@
+{
+    "version": "1.0.3.4",
+    "type": "mcu",
+    "releaseDate": "2025-12-15T00:00:00Z",
+    "fileSize": 1409968,
+    "sha256": "bc95ab23b11a9f34e8b48081f5ded9e6372936e79d905568683b360d12e62615",
+    "changelog": [
+        "FlashPen MCU固件 v1.0.3.4 正式版本",
+        "优化烧录稳定性和成功率",
+        "修复已知bug，提升整体性能",
+        "增强设备兼容性"
+    ],
+    "downloadUrl": "https://packages.aliyun.com/npm/repo-onzsp/@yynelec/flashpen-firmware/download/@yynelec/flashpen-firmware-1.0.3.4.tgz",
+    "compatibility": {
+        "minAppVersion": "1.4.0",
+        "targetDevices": [
+            "FlashPen V1",
+            "FlashPen V2"
+        ],
+        "supportedChips": [
+            "STM32F103C8Tx",
+            "STM32G070CBTx"
+        ]
+    }
+}
